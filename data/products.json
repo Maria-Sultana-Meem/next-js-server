@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Headphones",
+    "description": "Experience premium sound quality with our wireless headphones, featuring advanced noise cancellation, long-lasting battery life, and comfortable over-ear design. Perfect for music lovers, gamers, and professionals on the go.",
+    "price": 99.99,
+    "image": "https://i.ibb.co.com/q3dCsCzc/earphone.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Smart Watch",
+    "description": "Stay connected and track your fitness with our versatile smart watch. Monitor your heart rate, steps, sleep, and receive notifications directly on your wrist. Sleek design fits all occasions.",
+    "price": 149.99,
+    "image": "https://i.ibb.co.com/yc6hZDGk/watch.jpg"
+  },
+  {
+    "id": "3",
+    "name": "Bluetooth Speaker",
+    "description": "Portable Bluetooth speaker delivering crystal-clear audio with deep bass. Compact design, water-resistant, and long battery life makes it perfect for outdoor adventures, parties, or relaxing at home.",
+    "price": 79.99,
+    "image": "https://i.ibb.co.com/YFgM3hyB/blutooth.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Laptop Backpack",
+    "description": "Durable and stylish laptop backpack with multiple compartments. Protects your laptop, books, and gadgets while providing comfortable straps and ergonomic support for daily commuting or travel.",
+    "price": 59.99,
+    "image": "https://i.ibb.co.com/YTtFTrRf/bag.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Gaming Mouse",
+    "description": "High-precision gaming mouse with customizable DPI settings and ergonomic design. Perfect for competitive gamers, ensuring smooth and accurate movements for FPS, MOBA, or MMO games.",
+    "price": 49.99,
+    "image": "https://i.ibb.co.com/6JVtds8D/mouse.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Mechanical Keyboard",
+    "description": "Premium mechanical keyboard with tactile switches for responsive and satisfying typing experience. Durable build and customizable RGB lighting make it ideal for both work and gaming.",
+    "price": 89.99,
+    "image": "https://i.ibb.co.com/7tkdXyd7/key.jpg"
+  },
+  {
+    "id": "7",
+    "name": "4K Monitor",
+    "description": "Ultra HD 4K monitor with stunning picture quality, vibrant colors, and fast refresh rate. Ideal for gaming, video editing, and professional work requiring crystal-clear visuals and accurate color representation.",
+    "price": 299.99,
+    "image": "https://i.ibb.co.com/BHSTLgW1/monitor.jpg"
+  },
+  {
+    "id": "8",
+    "name": "Fitness Tracker",
+    "description": "All-in-one fitness tracker to monitor your daily activity, sleep patterns, heart rate, and calories burned. Waterproof, lightweight, and stylish for continuous use throughout the day.",
+    "price": 69.99,
+    "image": "https://i.ibb.co.com/Y4cCXTBw/track.jpg"
+  },
+  {
+    "id": "9",
+    "name": "Portable Charger",
+    "description": "Compact and high-capacity portable charger that keeps your devices powered up wherever you go. Fast charging support, multiple USB ports, and sleek design for convenience on the move.",
+    "price": 29.99,
+    "image": "https://i.ibb.co.com/8nywBx2f/charger.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Smartphone Tripod",
+    "description": "Flexible and sturdy tripod for smartphones, perfect for photography, vlogging, and video recording. Adjustable height, 360° rotation, and lightweight design make it convenient for indoor and outdoor use.",
+    "price": 39.99,
+    "image": "https://i.ibb.co.com/snXt0ST/tripod.jpg"
+  },
+  {
+    "id": "1763996768793",
+    "title": "Custom Product Example",
+    "shortDescription": "This is a custom product with full detailed description and metadata for demonstration purposes.",
+    "fullDescription": "Our custom product is designed with premium materials and meticulous attention to detail. It offers superior performance, reliability, and aesthetic appeal, making it a must-have for professionals and enthusiasts alike. Includes features such as extended warranty, priority customer support, and optional personalization.",
+    "price": "1234",
+    "date": "2025-11-22",
+    "priority": "Low",
+    "image": "https://i.ibb.co.com/TBRs8fJZ/ad.jpg"
+  }
+]
